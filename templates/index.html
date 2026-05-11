@@ -132,7 +132,7 @@
   <script>
     AOS.init();
 
-    // Theme Toggle
+    // (Theme Toggle)
     const toggleBtn = document.getElementById('theme-toggle');
     const root = document.documentElement;
     toggleBtn.addEventListener('click', () => {
@@ -141,7 +141,7 @@
     });
     toggleBtn.textContent = root.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
 
-    // Tab Switcher
+    // (Tab Switcher)
     const tabs = document.querySelectorAll('.tab-button');
     const panes = document.querySelectorAll('.tab-pane');
     tabs.forEach((tab, i) => {
@@ -152,7 +152,7 @@
       });
     });
 
-    // Show spinner on form submit
+    // (Show spinner on form submi)
     document.getElementById('upload-form').addEventListener('submit', () => {
       document.getElementById('spinner').classList.remove('hidden');
     });
